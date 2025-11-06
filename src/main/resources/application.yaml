@@ -1,0 +1,19 @@
+spring:
+  ai:
+    mcp:
+      server:
+        name: mcp-server-time
+        version: 0.0.1
+        protocol: streamable
+        annotation-scanner:
+          enabled: true
+
+
+    openai:
+      api-key: ${GROQ_API_KEY}
+
+            
+server:
+  port: 8080
+
+      
