@@ -1,6 +1,7 @@
 package com.mcp.mcp_tuto;
 
 
+import org.springaicommunity.mcp.annotation.McpSampling;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Component;
 
@@ -17,6 +18,7 @@ public class TimezoneSamplingHandler {
         this.chatClient = chatClient;
     }
 
+    @McpSampling(clients = "mcp-server-time")
     public String getTimeForCountry(String country) {
 
         // Ask the model to return ONLY the timezone
